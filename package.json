@@ -1,0 +1,26 @@
+{
+  "name": "solana-token-cost-methodology",
+  "version": "1.0.0",
+  "description": "Open, reproducible cost model for launching an SPL token on Solana — the on-chain protocol floor (mint rent, Metaplex metadata, ATA, signatures, Raydium pool), with sources.",
+  "type": "module",
+  "main": "src/cost-model.ts",
+  "scripts": {
+    "example": "tsx src/cost-model.ts",
+    "test": "tsx test/cost-model.test.ts"
+  },
+  "keywords": [
+    "solana",
+    "spl-token",
+    "token-2022",
+    "memecoin",
+    "metaplex",
+    "raydium",
+    "solana-tools",
+    "cost-calculator"
+  ],
+  "homepage": "https://www.alchemii.io/solana-token-cost-calculator",
+  "license": "MIT",
+  "devDependencies": {
+    "tsx": "^4.0.0"
+  }
+}

@@ -1,0 +1,9 @@
+timestamp,sol_price_usd,config,total_sol,total_usd
+2026-05-29,200,bare-token+metadata-no-lp,0.014240,2.85
+2026-05-29,200,token+metadata+revoke,0.014255,2.85
+2026-05-29,200,token+metadata+revoke+service(alchemii 0.055),0.069255,13.85
+2026-05-29,200,full-launch+5sol-lp+burn(diy 0 service),5.414225,1082.85
+2026-05-29,200,full-launch+5sol-lp+burn(alchemii 0.055),5.469225,1093.85
+2026-05-29,150,token+metadata+revoke+service(alchemii 0.055),0.069255,10.39
+2026-05-29,250,token+metadata+revoke+service(alchemii 0.055),0.069255,17.31
+2026-05-29,200,full-launch+10sol-lp+burn(diy 0 service),10.414225,2082.85
