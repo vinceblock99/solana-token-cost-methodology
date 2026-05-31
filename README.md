@@ -18,7 +18,7 @@ Every SPL token pays the same Solana **protocol** costs regardless of which gene
 | Metaplex metadata PDA rent | `0.0107` | On-chain name / symbol / image link — **the largest line item** | ✅ yes |
 | Associated Token Account rent | `0.00204` | The deployer's first token account | ✅ yes |
 | Signature fee | `0.000005` | Per signature (5,000 lamports) | ❌ no (it's a fee) |
-| **Protocol floor (approx)** | **`~0.02`** | mint + metadata + ATA + a few signatures | mostly refundable |
+| **Protocol floor (approx)** | **`~0.0142`** | mint + metadata + ATA + a few signatures | mostly refundable |
 
 **The insight most guides miss:** the bulk of the "cost" of a bare token is **refundable rent**, not a fee. The true *spent* cost of minting a token is tiny (a few signature fees). The real money in a launch is **liquidity**, not creation.
 
